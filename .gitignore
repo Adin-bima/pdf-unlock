@@ -1,0 +1,6 @@
+.venv/
+pdf-files/
+*.pdf
+*.bak
+.DS_Store
+__pycache__/
